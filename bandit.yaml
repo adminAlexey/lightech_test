@@ -1,0 +1,7 @@
+profiles:
+  default:
+    exclude_dirs:
+      - tests
+      - migrations
+    checks:
+      - "!print"
